@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Otávio Araújo — Informática para Internet no IFRN</title>
+  <desc id="desc">Banner escuro com o nome de Otávio, sua formação no IFRN e uma ilustração de terminal de programação.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220" />
+      <stop offset="1" stop-color="#111d32" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#45e0bd" />
+      <stop offset="1" stop-color="#6e9fff" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#bg)" />
+  <circle cx="1110" cy="8" r="180" fill="#4966a8" opacity="0.09" />
+  <circle cx="1090" cy="315" r="120" fill="#45e0bd" opacity="0.06" />
+  <path d="M0 260 C240 215 430 325 650 260" fill="none" stroke="#6e9fff" stroke-opacity="0.12" stroke-width="2" />
+  <rect x="72" y="70" width="6" height="168" rx="3" fill="url(#accent)" />
+  <text x="104" y="143" fill="#f4f7ff" font-family="Inter,Arial,sans-serif" font-size="68" font-weight="750" letter-spacing="1">OTÁVIO</text>
+  <text x="104" y="208" fill="#f4f7ff" font-family="Inter,Arial,sans-serif" font-size="62" font-weight="750" letter-spacing="1">ARAÚJO</text>
+  <path d="M105 230 H450" stroke="url(#accent)" stroke-width="3" />
+  <text x="105" y="261" fill="#c1cde1" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="600" letter-spacing="1.4">INFORMÁTICA PARA INTERNET · IFRN</text>
+  <text x="105" y="289" fill="#8090aa" font-family="Inter,Arial,sans-serif" font-size="14" letter-spacing="1.2">PYTHON · DESENVOLVIMENTO WEB · APRENDER CONSTRUINDO</text>
+
+  <g transform="translate(710 52)">
+    <rect width="414" height="216" rx="15" fill="#111b2d" stroke="#34445e" stroke-width="1.5" />
+    <path d="M0 48 H414" stroke="#34445e" />
+    <circle cx="25" cy="24" r="5" fill="#ff7b72" />
+    <circle cx="45" cy="24" r="5" fill="#f6c65b" />
+    <circle cx="65" cy="24" r="5" fill="#45d6a5" />
+    <text x="92" y="29" fill="#8191aa" font-family="Menlo,Consolas,monospace" font-size="13">ideias.py</text>
+    <text x="30" y="87" fill="#62738e" font-family="Menlo,Consolas,monospace" font-size="14">01</text>
+    <text x="64" y="87" fill="#8eb4ff" font-family="Menlo,Consolas,monospace" font-size="15">projeto = {</text>
+    <text x="30" y="119" fill="#62738e" font-family="Menlo,Consolas,monospace" font-size="14">02</text>
+    <text x="64" y="119" fill="#c9d5e8" font-family="Menlo,Consolas,monospace" font-size="15">"foco": <tspan fill="#7be0c4">"web"</tspan>,</text>
+    <text x="30" y="151" fill="#62738e" font-family="Menlo,Consolas,monospace" font-size="14">03</text>
+    <text x="64" y="151" fill="#c9d5e8" font-family="Menlo,Consolas,monospace" font-size="15">"stack": <tspan fill="#7be0c4">"Python + ideias"</tspan></text>
+    <text x="30" y="183" fill="#62738e" font-family="Menlo,Consolas,monospace" font-size="14">04</text>
+    <text x="64" y="183" fill="#8eb4ff" font-family="Menlo,Consolas,monospace" font-size="15">}</text>
+    <path d="M365 88 l15 16 -15 16 M383 123 l-13 32" fill="none" stroke="#45d6c1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
+  </g>
+</svg>

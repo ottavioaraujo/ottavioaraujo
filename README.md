@@ -1,18 +1,18 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile-banner-light.svg" />
+  <img alt="Banner de Otávio Araújo, estudante de Informática para Internet no IFRN" src="profile-banner-dark.svg" width="100%" />
+</picture>
+
 <div align="center">
-
-# Olá, eu sou Otávio Araújo! 👋
-
-### Estudante de Informática para Internet · Desenvolvedor em formação
-
-<a href="https://github.com/ottavioaraujo"><img alt="GitHub: ottavioaraujo" src="https://img.shields.io/badge/GitHub-ottavioaraujo-181717?style=for-the-badge&logo=github"></a>
-<a href="https://instagram.com/ottavio.araujo"><img alt="Instagram: @ottavio.araujo" src="https://img.shields.io/badge/Instagram-@ottavio.araujo-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
-<a href="https://www.tiktok.com/@ottavio.araujo"><img alt="TikTok: @ottavio.araujo" src="https://img.shields.io/badge/TikTok-@ottavio.araujo-000000?style=for-the-badge&logo=tiktok&logoColor=white"></a>
-
+  <a href="https://github.com/ottavioaraujo"><img alt="GitHub: ottavioaraujo" src="https://img.shields.io/badge/GitHub-ottavioaraujo-181717?style=for-the-badge&logo=github"></a>
+  <a href="https://instagram.com/ottavio.araujo"><img alt="Instagram: @ottavio.araujo" src="https://img.shields.io/badge/Instagram-@ottavio.araujo-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="https://www.tiktok.com/@ottavio.araujo"><img alt="TikTok: @ottavio.araujo" src="https://img.shields.io/badge/TikTok-@ottavio.araujo-000000?style=for-the-badge&logo=tiktok&logoColor=white"></a>
 </div>
 
 ## 👨‍💻 Sobre mim
 
-Sou estudante do Ensino Médio Integrado ao Técnico em Informática para Internet no IFRN. Gosto de aprender construindo projetos e transformar ideias em soluções úteis. Tenho interesse em desenvolvimento web, programação, automação e criação de produtos digitais.
+Gosto de aprender construindo projetos e transformar ideias em soluções úteis. Tenho interesse em desenvolvimento web, programação e automação.
 
 ## 🎓 Formação e aprendizado
 
