@@ -7,20 +7,20 @@
       <stop offset="1" stop-color="#eaf2fa" />
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0969da" />
-      <stop offset="1" stop-color="#0969da" />
+      <stop offset="0" stop-color="#008f83" />
+      <stop offset="1" stop-color="#008f83" />
     </linearGradient>
   </defs>
   <rect width="1200" height="320" rx="20" fill="url(#bg)" />
-  <circle cx="1110" cy="8" r="180" fill="#388bfd" opacity="0.08" />
+  <circle cx="1110" cy="8" r="180" fill="#00a995" opacity="0.08" />
   <circle cx="1090" cy="315" r="120" fill="#21a88b" opacity="0.07" />
-  <path d="M0 260 C240 215 430 325 650 260" fill="none" stroke="#0969da" stroke-opacity="0.12" stroke-width="2" />
+  <path d="M0 260 C240 215 430 325 650 260" fill="none" stroke="#008f83" stroke-opacity="0.12" stroke-width="2" />
   <rect x="72" y="69" width="6" height="166" rx="3" fill="url(#accent)" />
   <text x="103" y="145" fill="#17243a" font-family="Inter,Arial,sans-serif" font-size="106" font-weight="800" letter-spacing="-2">OTÁVIO</text>
-  <path d="M510 134 H640" stroke="#0969da" stroke-width="4" />
+  <path d="M510 134 H640" stroke="#008f83" stroke-width="4" />
   <text x="103" y="224" fill="none" stroke="#17243a" stroke-width="1.6" stroke-linejoin="round" font-family="Inter,Arial,sans-serif" font-size="84" font-weight="500" letter-spacing="1.2">ARAÚJO</text>
-  <path d="M104 244 H650" stroke="#0969da" stroke-opacity="0.3" stroke-width="1.5" />
-  <path d="M105 266 l7 7 -7 7 -7 -7z" fill="#0969da" />
+  <path d="M104 244 H650" stroke="#008f83" stroke-opacity="0.3" stroke-width="1.5" />
+  <path d="M105 266 l7 7 -7 7 -7 -7z" fill="#008f83" />
   <text x="125" y="274" fill="#425675" font-family="Menlo,Consolas,monospace" font-size="14" font-weight="600" letter-spacing="0.7">INFORMÁTICA PARA INTERNET · IFRN / PROGRAMAÇÃO E WEB</text>
   <text x="125" y="298" fill="#64758e" font-family="Menlo,Consolas,monospace" font-size="12" letter-spacing="0.7">PYTHON · HTML · CSS · JAVASCRIPT · DJANGO · FLASK</text>
 
@@ -32,13 +32,13 @@
     <circle cx="65" cy="24" r="5" fill="#219d77" />
     <text x="92" y="29" fill="#65758d" font-family="Menlo,Consolas,monospace" font-size="13">ideias.py</text>
     <text x="30" y="87" fill="#8290a3" font-family="Menlo,Consolas,monospace" font-size="14">01</text>
-    <text x="64" y="87" fill="#0969da" font-family="Menlo,Consolas,monospace" font-size="15">projeto = {</text>
+    <text x="64" y="87" fill="#008f83" font-family="Menlo,Consolas,monospace" font-size="15">projeto = {</text>
     <text x="30" y="119" fill="#8290a3" font-family="Menlo,Consolas,monospace" font-size="14">02</text>
     <text x="64" y="119" fill="#23344e" font-family="Menlo,Consolas,monospace" font-size="15">"foco": <tspan fill="#087f78">"web"</tspan>,</text>
     <text x="30" y="151" fill="#8290a3" font-family="Menlo,Consolas,monospace" font-size="14">03</text>
     <text x="64" y="151" fill="#23344e" font-family="Menlo,Consolas,monospace" font-size="15">"stack": <tspan fill="#087f78">"Python + ideias"</tspan></text>
     <text x="30" y="183" fill="#8290a3" font-family="Menlo,Consolas,monospace" font-size="14">04</text>
-    <text x="64" y="183" fill="#0969da" font-family="Menlo,Consolas,monospace" font-size="15">}</text>
+    <text x="64" y="183" fill="#008f83" font-family="Menlo,Consolas,monospace" font-size="15">}</text>
     <path d="M365 88 l15 16 -15 16 M383 123 l-13 32" fill="none" stroke="#168e80" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8" />
   </g>
 </svg>

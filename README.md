@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile-banner-dark.svg?v=504ae1e" />
-  <source media="(prefers-color-scheme: light)" srcset="profile-banner-light.svg?v=504ae1e" />
-  <img alt="Banner de Otávio Araújo, estudante de Informática para Internet no IFRN" src="profile-banner-dark.svg?v=504ae1e" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="profile-banner-dark-teal.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="profile-banner-light-teal.svg" />
+  <img alt="Banner de Otávio Araújo, estudante de Informática para Internet no IFRN" src="profile-banner-dark-teal.svg" width="100%" />
 </picture>
 
 <div align="center">
