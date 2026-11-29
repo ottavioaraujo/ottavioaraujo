@@ -3,8 +3,8 @@
   <desc id="desc">Banner escuro com o nome de Otávio, sua formação no IFRN e uma ilustração de terminal de programação.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1220" />
-      <stop offset="1" stop-color="#111d32" />
+      <stop offset="0" stop-color="#0d1117" />
+      <stop offset="1" stop-color="#10151c" />
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#8b5cf6" />
@@ -12,21 +12,21 @@
     </linearGradient>
   </defs>
   <rect width="1200" height="320" rx="20" fill="url(#bg)" />
-  <circle cx="1110" cy="8" r="180" fill="#4966a8" opacity="0.09" />
-  <circle cx="1090" cy="315" r="120" fill="#45e0bd" opacity="0.06" />
-  <path d="M0 260 C240 215 430 325 650 260" fill="none" stroke="#6e9fff" stroke-opacity="0.12" stroke-width="2" />
+  <circle cx="1110" cy="8" r="180" fill="#8b5cf6" opacity="0.07" />
+  <circle cx="1090" cy="315" r="120" fill="#8b5cf6" opacity="0.045" />
+  <path d="M0 260 C240 215 430 325 650 260" fill="none" stroke="#8b5cf6" stroke-opacity="0.1" stroke-width="2" />
   <rect x="72" y="69" width="6" height="166" rx="3" fill="url(#accent)" />
-  <text x="103" y="145" fill="#f4f1eb" font-family="Inter,Arial,sans-serif" font-size="106" font-weight="800" letter-spacing="-2">OTÁVIO</text>
+  <text x="103" y="145" fill="#e6edf3" font-family="Inter,Arial,sans-serif" font-size="106" font-weight="800" letter-spacing="-2">OTÁVIO</text>
   <path d="M510 134 H640" stroke="#9b70ff" stroke-width="4" />
-  <text x="103" y="224" fill="none" stroke="#f4f1eb" stroke-width="1.6" stroke-linejoin="round" font-family="Inter,Arial,sans-serif" font-size="84" font-weight="500" letter-spacing="1.2">ARAÚJO</text>
+  <text x="103" y="224" fill="none" stroke="#e6edf3" stroke-width="1.6" stroke-linejoin="round" font-family="Inter,Arial,sans-serif" font-size="84" font-weight="500" letter-spacing="1.2">ARAÚJO</text>
   <path d="M104 244 H650" stroke="#9b70ff" stroke-opacity="0.3" stroke-width="1.5" />
   <path d="M105 266 l7 7 -7 7 -7 -7z" fill="#9b70ff" />
   <text x="125" y="274" fill="#c1cde1" font-family="Menlo,Consolas,monospace" font-size="14" font-weight="600" letter-spacing="0.7">INFORMÁTICA PARA INTERNET · IFRN / PROGRAMAÇÃO E WEB</text>
   <text x="125" y="298" fill="#8090aa" font-family="Menlo,Consolas,monospace" font-size="12" letter-spacing="0.7">PYTHON · HTML · CSS · JAVASCRIPT · DJANGO · FLASK</text>
 
   <g transform="translate(710 52)">
-    <rect width="414" height="216" rx="15" fill="#111b2d" stroke="#34445e" stroke-width="1.5" />
-    <path d="M0 48 H414" stroke="#34445e" />
+    <rect width="414" height="216" rx="15" fill="#0d1117" stroke="#30363d" stroke-width="1.5" />
+    <path d="M0 48 H414" stroke="#30363d" />
     <circle cx="25" cy="24" r="5" fill="#ff7b72" />
     <circle cx="45" cy="24" r="5" fill="#f6c65b" />
     <circle cx="65" cy="24" r="5" fill="#45d6a5" />
